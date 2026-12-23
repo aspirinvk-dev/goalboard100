@@ -1,0 +1,25 @@
+{
+  "name": "100일 목표보드",
+  "short_name": "100일목표보드",
+  "description": "매일 사진 한 장으로 100일 챌린지",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f1ea",
+  "theme_color": "#e2432a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
