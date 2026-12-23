@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
-<link rel="manifest" href="/manifest.json">
+<link rel="manifest" href="/goalboard100/manifest.json">
 <meta name="theme-color" content="#e2432a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="apple-touch-icon" href="/icon_192.png">
+<link rel="apple-touch-icon" href="/goalboard100/icon_192.png">
 <title>100일 목표보드</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -698,7 +698,7 @@ $('setBtn').onclick=()=>{const t=cur();if(t)openSetup(t);};
 $('viewBtn').onclick=openOverview;
 load();applySkin();applyFont();getDownloads();
 openDB().then(render);
-if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js').catch(()=>{});}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('/goalboard100/sw.js').catch(()=>{});}
 })();
 </script>
 </body>
