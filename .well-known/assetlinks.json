@@ -1,0 +1,8 @@
+[{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+          "namespace": "android_app",
+          "package_name": "com.ideaspray.goalboard100",
+          "sha256_cert_fingerprints": ["C1:1A:9B:57:4C:B2:05:B5:D2:0F:41:D9:67:F0:79:1D:DA:B2:C1:02:31:E6:70:37:C2:F3:F3:7E:16:0A:70:74"]
+    }
+}]
